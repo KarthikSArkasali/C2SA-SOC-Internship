@@ -1,6 +1,7 @@
 # Week 1–2 SOC Analyst Internship — Module 1-Report
 
 # C2 SA INTEL: SOC Analyst Internship
+# Module 1Practical Tasks
 # Module 1: Weeks 1–2 SOC Investigation Report
 
 ## 1. Incident Triage Summary
