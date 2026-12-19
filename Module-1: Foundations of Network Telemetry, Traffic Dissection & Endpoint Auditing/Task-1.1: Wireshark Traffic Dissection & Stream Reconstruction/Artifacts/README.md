@@ -38,5 +38,7 @@ The `shell.php` file is a potentially dangerous PHP reverse shell. Do not execut
 ## Investigation Status
 
 **Status:** Completed core network traffic investigation.
+
 **Key Finding:** FTP was abused to upload a PHP reverse shell to the Linux web directory.
+
 **Severity:** Critical
