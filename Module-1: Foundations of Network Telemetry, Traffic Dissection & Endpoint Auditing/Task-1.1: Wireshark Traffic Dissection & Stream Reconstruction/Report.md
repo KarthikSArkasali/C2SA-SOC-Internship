@@ -380,23 +380,3 @@ The H4cked investigation demonstrates a successful compromise of a Linux web ser
 The TryHackMe H4cked investigation demonstrates a multi-stage Linux server compromise. Network traffic analysis identified FTP brute-force activity, successful authentication, malicious PHP file upload and reverse-shell communication. Further investigation documented remote command execution and privilege escalation to root. The investigation highlights the importance of network traffic inspection, authentication monitoring, file-upload detection and privilege escalation analysis in identifying compromised Linux systems. The findings demonstrate practical SOC Analyst L1 skills in network forensics, attack reconstruction, IOC identification and incident reporting.
 
 **Final Severity: Critical**
-
----
-
-# 11. Evidence Appendix
-
-| Evidence ID | Description |
-|---|---|
-| E-01 | Wireshark PCAP overview |
-| E-02 | FTP authentication attempts |
-| E-03 | Successful FTP authentication |
-| E-04 | FTP directory inspection |
-| E-05 | PHP reverse-shell upload |
-| E-06 | FTP TCP stream reconstruction |
-| E-07 | Reverse-shell communication |
-| E-08 | Attacker command execution |
-| E-09 | Interactive shell evidence |
-| E-10 | Root privilege escalation |
-| E-11 | Reptile project download evidence |
-| E-12 | IOC extraction and enrichment |
-
