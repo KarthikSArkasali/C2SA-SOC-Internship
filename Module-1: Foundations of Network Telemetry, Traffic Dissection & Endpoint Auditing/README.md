@@ -61,35 +61,6 @@ The exercises follow a structured security investigation workflow:
 | Threat Assessment | Evaluate observed behavior, potential impact, and incident severity. |
 | Documentation | Record technical findings, supporting evidence, and recommended actions. |
 
-## Repository Structure
-
-Each task follows an independent documentation structure to maintain clear separation between investigation evidence, extracted artifacts, and final reports.
-
-```text
-Module-1/
-│
-├── README.md
-│
-├── Task-1.1/
-│   ├── README.md
-│   ├── Evidence/
-│   ├── Artifacts/
-│   └── Report.md
-│
-├── Task-1.2/
-│   ├── README.md
-│   ├── Evidence/
-│   ├── Artifacts/
-│   └── Report.md
-│
-├── Task-1.3/
-├── Task-1.4/
-├── Task-1.5/
-└── Task-1.6/
-```
-
-The directory structure above illustrates the documentation approach. Individual task directories retain their existing repository names.
-
 ## Reporting & Evidence Standards
 
 Investigation reports are documented using a consistent, evidence-driven approach.
