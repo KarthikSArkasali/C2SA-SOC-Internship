@@ -1,8 +1,6 @@
 # Artifacts
 
-This folder contains the files collected and generated during the TryHackMe H4cked network traffic investigation.
-
-The artifacts provide evidence of FTP authentication, directory enumeration, PHP web shell activity, and file analysis.
+This folder contains the files collected and generated during the TryHackMe H4cked network traffic investigation. The artifacts provide evidence of FTP authentication, directory enumeration, PHP web shell activity, and file analysis.
 
 ## Artifact Files
 
@@ -35,14 +33,10 @@ The collected artifacts support the following findings:
 
 ## Security Note
 
-The `shell.php` file is a potentially dangerous PHP reverse shell. Do not execute it on a production system or an internet-connected machine.
-
-Credentials, private IP information, and other sensitive details should be reviewed before making this repository public.
+The `shell.php` file is a potentially dangerous PHP reverse shell. Do not execute it on a production system or an internet-connected machine. Credentials, private IP information, and other sensitive details should be reviewed before making this repository public.
 
 ## Investigation Status
 
 **Status:** Completed core network traffic investigation.
-
 **Key Finding:** FTP was abused to upload a PHP reverse shell to the Linux web directory.
-
 **Severity:** Critical
